@@ -1,8 +1,10 @@
+
 import requests
 import os
+from urllib.parse import quote
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(dotenv_path=os.path.join(os.path.dirname(__file__), '.env'))
 
 backend_url = os.getenv(
     'backend_url', default="http://localhost:3030")
@@ -26,7 +28,7 @@ def get_request(endpoint, **kwargs):
 
 
 def analyze_review_sentiments(text):
-    request_url = sentiment_analyzer_url + "analyze/" + text
+    request_url = sentiment_analyzer_url + "analyze/" + quote(text, safe="")
     try:
         response = requests.get(request_url)
         return response.json()

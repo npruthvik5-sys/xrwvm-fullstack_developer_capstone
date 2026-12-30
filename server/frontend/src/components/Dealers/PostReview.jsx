@@ -49,13 +49,13 @@ const PostReview = () => {
 
     console.log(jsoninput);
     const res = await fetch(review_url, {
-      method: "POST",
-      headers: {
+        method: "POST",
+        credentials: "include",
+        headers: {
           "Content-Type": "application/json",
-      },
-      body: jsoninput,
-  });
-
+        },
+        body: jsoninput,
+      });
   const json = await res.json();
   if (json.status === 200) {
       window.location.href = window.location.origin+"/dealer/"+id;
