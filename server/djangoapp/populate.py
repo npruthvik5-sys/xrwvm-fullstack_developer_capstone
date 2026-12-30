@@ -31,9 +31,9 @@ def initiate():
         ("A6", "SUV", 2023, 2),
         ("Sorrento", "SUV", 2023, 3),
         ("Carnival", "SUV", 2023, 3),
-        ("Cerato", "Sedan", 2023, 3),
-        ("Corolla", "Sedan", 2023, 4),
-        ("Camry", "Sedan", 2023, 4),
+        ("Cerato", "SEDAN", 2023, 3),
+        ("Corolla", "SEDAN", 2023, 4),
+        ("Camry", "SEDAN", 2023, 4),
         ("Kluger", "SUV", 2023, 4),
     ]
 
